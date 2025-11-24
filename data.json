@@ -1,0 +1,370 @@
+[
+  {
+    "Nome": "O Menino e a Garça",
+    "Ano": 2023,
+    "Duração": "2h 4min",
+    "Resumo": "Mahito, após perder sua mãe, ele encontrará uma garça avisando sobre sua mãe está viva, juntos irão entrar em uma aventura",
+    "links": [
+      {
+        "url": "https://www.netflix.com/watch/81725555?source=35",
+        "texto": "Netflix"
+      },
+      {
+        "url": "https://www.primevideo.com/dp/amzn1.dv.gti.1d9507c0-e848-46cc-a9f7-da6c522d3491?autoplay=0&ref_=atv_cf_strg_wb",
+        "texto": "Amazon Prime"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ehUkMJchv34",
+        "texto": "YouTube"
+      }
+    ]
+  },
+  {
+    "Nome": "O Mundo dos Pequeninos",
+    "Ano": 2010,
+    "Duração": "1h 34min",
+    "Resumo": "Arrietty, uma jovem determinada, junto com sua familia procuram sobreviverem principalmente por saberem que existem poucos da especie deles",
+    "links": [
+      {
+        "url": "https://www.netflix.com/watch/70216227?source=35",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "A Viagem de Chihiro",
+    "Ano": 2001,
+    "Duração": "2h 5min",
+    "Resumo": "Chihiro, uma garota de 10 anos, descobre um mundo secreto de espíritos. Quando seus pais são transformados em porcos, ela deve trabalhar em uma casa de banhos para seres sobrenaturais para encontrar uma maneira de libertá-los.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/60023642",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "Meu Amigo Totoro",
+    "Ano": 1988,
+    "Duração": "1h 26min",
+    "Resumo": "Duas irmãs se mudam para o interior e encontram espíritos da floresta, incluindo a criatura gigante e adorável chamada Totoro, vivendo em uma árvore cânfora gigante perto de sua casa.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/60023641",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "O Castelo Animado",
+    "Ano": 2004,
+    "Duração": "1h 59min",
+    "Resumo": "Sophie, uma jovem chapeleira, é amaldiçoada por uma bruxa e transformada em uma mulher idosa. Ela embarca em uma jornada no castelo mágico de um feiticeiro para tentar quebrar o feitiço.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/70028883",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "Princesa Mononoke",
+    "Ano": "1997",
+    "Duração": "2h 14m",
+    "Resumo": "Um jovem guerreiro é amaldiçoado e viaja para o oeste em busca de uma cura. Ele se envolve na guerra entre os deuses da floresta e uma comunidade humana de mineiros, e deve encontrar um caminho para a coexistência.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/20556131",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "O Túmulo dos Vagalumes",
+    "Ano": "1988",
+    "Duração": "1h 29m",
+    "Resumo": "Durante a Segunda Guerra Mundial no Japão, dois irmãos órfãos, Seita e Setsuko, lutam desesperadamente pela sobrevivência em meio à escassez e à destruição dos bombardeios aliados.",
+    "links": [
+      {
+        "url": "https://www.primevideo.com/tomb-of-the-fireflies",
+        "texto": "Prime Video"
+      }
+    ]
+  },
+  {
+    "Nome": "Ponyo: Uma Amizade que Veio do Mar",
+    "Ano": "2008",
+    "Duração": "1h 41m",
+    "Resumo": "Ponyo, um peixinho dourado que deseja se tornar humana, é resgatada por um menino chamado Sosuke. Sua amizade e desejo desencadeiam uma série de eventos mágicos que ameaçam o equilíbrio do oceano.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/70104675",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "O Serviço de Entregas de Kiki",
+    "Ano": "1989",
+    "Duração": "1h 43m",
+    "Resumo": "A jovem bruxa Kiki, aos 13 anos, se muda para uma nova cidade para completar seu treinamento. Ela usa sua única habilidade mágica, voar de vassoura, para iniciar um serviço de entregas e aprender sobre independência.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/60027734",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "Porco Rosso",
+    "Ano": "1992",
+    "Duração": "1h 34m",
+    "Resumo": "Em um cenário pós-Primeira Guerra Mundial no Adriático, um ás da aviação italiano amaldiçoado, que agora se parece com um porco, vive como caçador de recompensas, lutando contra piratas aéreos.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/60027735",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "O Conto da Princesa Kaguya",
+    "Ano": "2013",
+    "Duração": "2h 17m",
+    "Resumo": "Baseado em um conto folclórico japonês, uma pequena criatura é encontrada dentro de um broto de bambu e rapidamente cresce, tornando-se uma bela princesa que atrai pretendentes da realeza, mas guarda um segredo celestial.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/70301019",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "Contos de Terramar",
+    "Ano": "2006",
+    "Duração": "1h 55m",
+    "Resumo": "O mundo de Terramar está em desequilíbrio, com dragões aparecendo e colheitas murchando. O mago Gedo e o príncipe Arren, atormentado por fantasmas, unem forças para descobrir a causa da catástrofe.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/70054736",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "Sussurros do Coração",
+    "Ano": "1995",
+    "Duração": "1h 51m",
+    "Resumo": "Shizuku, uma jovem sonhadora que adora ler, descobre que todos os livros que ela pegou na biblioteca foram lidos anteriormente pelo mesmo garoto. Ela o encontra e passa a descobrir seus próprios sonhos e talentos.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/60027736",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "Pom Poko",
+    "Ano": "1994",
+    "Duração": "1h 59m",
+    "Resumo": "Guaxinins (tanuki) japoneses, mestres em transformação, lutam para proteger sua floresta do desenvolvimento urbano agressivo. Eles usam todos os seus truques e poderes para assustar os construtores humanos.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/60027737",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "Eu Posso Ouvir o Oceano",
+    "Ano": "1993",
+    "Duração": "1h 12m",
+    "Resumo": "Um filme focado em um triângulo amoroso e as complexidades da amizade e do crescimento, narrando as memórias de Taku sobre sua amizade com Yutaka e a chegada de uma nova estudante de Tóquio, Rikako.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/70026759",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "Nausicaä do Vale do Vento",
+    "Ano": "1984",
+    "Duração": "1h 57m",
+    "Resumo": "Em um futuro pós-apocalíptico, a princesa Nausicaä, que ama a natureza e a paz, tenta evitar uma guerra entre reinos vizinhos e impedir que a humanidade destrua o Mar da Corrupção, uma selva tóxica cheia de insetos gigantes.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/60023605",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "Da Colina da Papoula",
+    "Ano": "2011",
+    "Duração": "1h 31m",
+    "Resumo": "Ambientado em Yokohama, em 1963, o filme conta a história de Umi, uma estudante que se envolve com o clube de jornalismo da escola e luta para salvar um antigo clube estudantil da demolição.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/70217983",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "Vidas ao Vento",
+    "Ano": "2013",
+    "Duração": "2h 6m",
+    "Resumo": "Uma cinebiografia ficcional de Jiro Horikoshi, o designer-chefe de vários caças japoneses usados durante a Segunda Guerra Mundial. O filme explora sua paixão pela engenharia e o custo de seus sonhos.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/70273297",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "Quando Marnie Estava Lá",
+    "Ano": "2014",
+    "Duração": "1h 43m",
+    "Resumo": "Anna, uma garota tímida e asmática, é enviada para o campo e se depara com uma mansão abandonada onde conhece Marnie, uma garota misteriosa. A amizade delas revela segredos de família e o passado da casa.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/80027376",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "O Reino dos Gatos",
+    "Ano": "2002",
+    "Duração": "1h 15m",
+    "Resumo": "Haru, uma adolescente entediada, salva um gato de ser atropelado. O gato acaba sendo o Príncipe do Reino dos Gatos, e, em agradecimento, Haru é arrastada para este reino mágico, onde corre o risco de ser transformada em felina.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/60029517",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "A Tartaruga Vermelha",
+    "Ano": "2016",
+    "Duração": "1h 20m",
+    "Resumo": "Um homem naufragado em uma ilha tropical tenta construir uma jangada para escapar. No entanto, seus esforços são frustrados repetidamente por uma tartaruga vermelha gigante, com quem ele acaba estabelecendo um vínculo profundo e surreal.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/80108399",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "O Castelo no Céu",
+    "Ano": "1986",
+    "Duração": "2h 4m",
+    "Resumo": "Um jovem órfão e uma garota com um misterioso pingente de cristal procuram a lendária ilha voadora de Laputa, enquanto são perseguidos por piratas aéreos e agentes do governo que buscam o poder da ilha.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/60032609",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "Memórias de Ontem",
+    "Ano": "1991",
+    "Duração": "1h 58m",
+    "Resumo": "Taeko, uma mulher de 27 anos de Tóquio, viaja para o campo para ajudar na colheita de açafrão. Durante a viagem, ela é assombrada pelas vívidas memórias de sua infância, forçando-a a questionar quem ela se tornou.",
+    "links": [
+      {
+        "url": "https://www.netflix.com/title/70200806",
+        "texto": "Netflix"
+      }
+    ]
+  },
+  {
+    "Nome": "Earwig e a Bruxa",
+    "Ano": "2020",
+    "Duração": "1h 22m",
+    "Resumo": "Anya, uma órfã que adora viver em seu orfanato, é adotada por uma bruxa egoísta e seu estranho parceiro. Anya descobre que tem poderes mágicos e se esforça para sobreviver e aprender a usar a magia a seu favor.",
+    "links": [
+      {
+        "url": "https://www.hbomax.com/earwig-and-the-witch",
+        "texto": "HBO Max"
+      }
+    ]
+  },
+  {
+    "Nome": "Lupin III: O Castelo de Cagliostro",
+    "Ano": "1979",
+    "Duração": "1h 40m",
+    "Resumo": "O mestre ladrão Lupin III e seu parceiro Jigen descobrem que o dinheiro que roubaram é falso. Eles viajam para Cagliostro para expor o falsificador e resgatar uma princesa em apuros.",
+    "links": [
+      {
+        "url": "https://www.crunchyroll.com/series/lupin-the-3rd-the-castle-of-cagliostro",
+        "texto": "Crunchyroll"
+      }
+    ]
+  },
+  {
+    "Nome": "Panda! Go, Panda!",
+    "Ano": "1972",
+    "Duração": "1h 14m",
+    "Resumo": "Dois curtas influentes dirigidos por Isao Takahata e escritos por Hayao Miyazaki. A história segue Mimiko, uma garota que adota um bebê panda e seu pai, criando uma família incomum e enfrentando aventuras urbanas.",
+    "links": [
+      {
+        "url": "http://www.ghibli-museum.jp/panda",
+        "texto": "Disponível em coleções Ghibli"
+      }
+    ]
+  },
+  {
+    "Nome": "O Grande Aventureiro Hórus, Príncipe do Sol",
+    "Ano": "1968",
+    "Duração": "1h 22m",
+    "Resumo": "Um filme seminal dirigido por Isao Takahata (com Hayao Miyazaki como animador-chave), que narra a jornada de Horus para derrotar um demônio do gelo e restaurar a paz em sua aldeia. Essencial para o desenvolvimento do estilo Ghibli.",
+    "links": [
+      {
+        "url": "http://horus-archives.org/film-access",
+        "texto": "Filmoteca Histórica Japonesa"
+      }
+    ]
+  },
+  {
+    "Nome": "On Your Mark",
+    "Ano": "1995",
+    "Duração": "6m 40s",
+    "Resumo": "Um curta-metragem musical de fantasia dirigido por Hayao Miyazaki para a dupla de rock japonesa Chage & Aska. É uma visão distópica de um futuro onde a poluição domina e anjos são resgatados de bunkers científicos.",
+    "links": [
+      {
+        "url": "https://www.youtube.com/ghibli-music-videos",
+        "texto": "YouTube Oficial Ghibli"
+      }
+    ]
+  },
+  {
+    "Nome": "A Caçadora de Baleias (Kujiratori)",
+    "Ano": "2001",
+    "Duração": "16m",
+    "Resumo": "Um curta exibido no Museu Ghibli. Crianças em idade escolar encenam uma peça sobre a caça às baleias, mas sua imaginação se manifesta, e o cenário se transforma em um vasto oceano onde a peça se torna realidade.",
+    "links": [
+      {
+        "url": "https://www.ghibli-museum.jp/shorts/kujiratori",
+        "texto": "Exclusivo Museu Ghibli"
+      }
+    ]
+  },
+  {
+    "Nome": "Ghiblies Episode 2",
+    "Ano": "2002",
+    "Duração": "25m",
+    "Resumo": "Uma série de curtas animados que retratam a vida cotidiana e as peculiaridades dos funcionários do Studio Ghibli. O 'Episódio 2' foca em paródias leves e humor de escritório.",
+    "links": [
+      {
+        "url": "http://ghibli-archives.jp/ghiblies2",
+        "texto": "Disponível em DVD Ghibli Collection"
+      }
+    ]
+  }
+]
